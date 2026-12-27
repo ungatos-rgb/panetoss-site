@@ -52,3 +52,17 @@
 .phase:before{content:"";background:#a4eeff;width:8px;height:8px;border-radius:50%}
 @media(max-width:940px){.pair{max-width:94%;font-size:14px}.copy p{font-size:16px}.copy{padding-block:30px}}
 @media(max-width:720px){.pair{max-width:400px;margin-top:18px;padding:12px 4px;font-size:14px}.pair svg{height:36px}.bridge{font-size:12px}.bridge svg{height:22px}.copy .links{margin-top:16px}.copy p{font-size:clamp(13px,3.75vw,16px)}.eyebrow{font-size:13px}.copy{padding-block:24px}.route{font-size:15px}.copy h1{margin:10px 0 14px}}
+
+.legalbar,.languages{display:flex;align-items:center;justify-content:space-between}
+.legalbar{gap:12px;flex-wrap:wrap;margin-bottom:24px}
+.languages{flex:none;padding:3px;background:#edf2ff;border-radius:24px}
+.languages a{padding:5px 12px;color:#1c419e;font:600 14px/1.6 "Segoe UI",Meiryo,sans-serif;text-decoration:none;border-radius:20px}
+.languages a[aria-current]{color:white;background:#214adc}
+header .bar{gap:22px}
+html:lang(en) .copy h1{font-size:clamp(26px,3.95vw,52px);line-height:1.17;letter-spacing:-.045em}
+html:lang(en) body{line-height:1.6;overflow-wrap:break-word}
+html:lang(en) h2,html:lang(en) h3{line-height:1.22}
+@media(max-width:1110px){header nav{display:none}}
+@media(max-width:720px){html:lang(en) .copy h1{font-size:clamp(24px,7.8vw,46px)}header .bar{gap:6px}.languages a{font-size:13px;padding:6px 9px}}
+@media(max-width:495px){header .topbtn{display:none}}
+@media(max-width:360px){header .brand{font-size:19px}header .brand img{width:30px}.languages a{padding-inline:7px}}

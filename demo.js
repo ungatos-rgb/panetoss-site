@@ -1,8 +1,9 @@
 (() => {
   const wait = window.PANETOSS_PLAN.waitSeconds;
   if (!Number.isSafeInteger(wait) || wait < 0) throw Error("waitSeconds must be a non-negative integer");
-  const duration = (wait >= 60 ? Math.floor(wait / 60) + "分" : "") +
-      (wait % 60 || !wait ? wait % 60 + "秒" : "");
+  const english = document.documentElement.lang === "en";
+  const duration = (wait >= 60 ? Math.floor(wait / 60) + (english ? " min " : "分") : "") +
+      (wait % 60 || !wait ? wait % 60 + (english ? " sec" : "秒") : "");
   document.querySelectorAll("[data-wait]").forEach(el => el.textContent = duration);
   const box = document.querySelector(".demo");
   const clock = box.querySelector("#clock");
@@ -33,6 +34,7 @@
     clearInterval(timer);
     deadline = Date.now() + wait * 1000;
     box.querySelector('[data-state="end"] h3').textContent =
+      english ? "Your " + minutes + "-minute session has ended" :
       minutes === 60 ? "広告特典の60分が終わりました" : "無料の30分が終わりました";
     display("end",focus);
     timer = setInterval(update,250);

@@ -6,8 +6,8 @@
 <meta name="theme-color" content="#f5f8ff"><meta property="og:title" content="Panetoss ｜ パネトス">
 <meta property="og:description" content="Windows版とAndroid版をセットで使う、双方向の画面共有アプリ。すべての機能を無料で何度でも。">
 <meta property="og:image" content="https://ungatos-rgb.github.io/panetoss-site/assets/main.png">
-<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="style.css"></head>
-<body><header><div class="wrap bar"><a class="brand" href="#top"><img src="assets/icon.svg" alt="">Panetoss</a><nav><a href="#windows">Windows版</a><a href="#how">使い方</a><a href="#plan">無料でできること</a><a href="#faq">よくある質問</a></nav><a class="topbtn" href="#release">配信情報 <b>↓</b></a></div></header>
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="style.css?v=bi1"><link rel="alternate" hreflang="ja" href="index.html"><link rel="alternate" hreflang="en" href="index-en.html"><script src="language.js"></script></head>
+<body><header><div class="wrap bar"><a class="brand" href="#top"><img src="assets/icon.svg" alt="">Panetoss</a><nav><a href="#windows">Windows版</a><a href="#how">使い方</a><a href="#plan">無料でできること</a><a href="#faq">よくある質問</a></nav><a class="topbtn" href="#release">配信情報 <b>↓</b></a><div class="languages" role="group" aria-label="Language / 言語"><a lang="ja" href="index.html?lang=ja" aria-current="true">日本語</a><a lang="en" href="index-en.html?lang=en">English</a></div></div></header>
 <main id="top">
 <section class="hero"><div class="wrap intro">
 <div class="copy"><div class="eyebrow">パネトス ｜ 双方向の画面共有</div>
@@ -35,7 +35,7 @@
 <div class="tabs"><input type="radio" id="pc" name="way" checked><label for="pc">PC → スマホ</label><input type="radio" id="mobile" name="way"><label for="mobile">スマホ → PC</label>
 <ol class="forward"><li><h3>同じWi-Fiにつなぐ</h3>PCとスマホを同じWi-Fiにつなぎ、両方でパネトスを開きます。</li><li><h3>映したい窓を選ぶ</h3>PCで「窓を選ぶ」を押し、共有するウィンドウを指定します。</li><li><h3>初回はQRコードを読む</h3>スマホのアプリでPCのQRコードを読み、番号が一致したらPCで「許可する」を押します。</li></ol>
 <ol class="reverse"><li><h3>両方でアプリを開く</h3>同じWi-Fiに接続して、スマホとPCでパネトスを開きます。</li><li><h3>スマホから共有を始める</h3>「このスマホをPCに映す」を選び、案内に沿ってPCに接続します。</li><li><h3>映す範囲を確認する</h3>番号を照合し、PCで「映す」を選びます。スマホの画面を映すたびに、Androidの確認画面で共有範囲を選んで許可してください。</li></ol></div>
-<p class="hint">USBケーブルでも接続できます。スマホのUSBテザリングをオンにしてください。PCの通信に携帯回線のデータを使う場合があります。</p></section>
+<p class="hint">USB接続はスマホの「USBテザリング」をオンに。画面共有にモバイルデータは使いません。PCのネット通信にも使わない場合は、Windows版の設定で「スマホを通さない」を選べます。</p></section>
 <section id="plan"><div class="wrap block"><small>PLANS</small><h2>どちらの向きも、無料で何度でも。</h2>
 <p>全機能を無料で使えます。長い作業を続けたい方には、時間を気にせず使える有料版も用意しました。</p>
 <div class="plans"><article><h3>無料版</h3><strong>全機能が使えます</strong><p>画面共有も遠隔操作も、回数に制限はありません。1回の共有は30分。共有がいったん止まったら、続け方を選べます。</p>
@@ -79,4 +79,4 @@ document.querySelectorAll('a[data-way]').forEach(link => {
   });
 });
 </script>
-<script src="plan-config.js"></script><script src="demo.js"></script></body></html>
+<script src="plan-config.js"></script><script src="demo.js?v=bi1"></script></body></html>
