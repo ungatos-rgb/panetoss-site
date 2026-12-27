@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#f5f8ff"><meta property="og:title" content="Panetoss">
 <meta property="og:description" content="Panetoss lets you share and control screens between your Windows PC and Android phone in either direction for free.">
 <meta property="og:image" content="https://ungatos-rgb.github.io/panetoss-site/assets/main.png">
-<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="style.css?v=bi1"><link rel="alternate" hreflang="ja" href="index.html"><link rel="alternate" hreflang="en" href="index-en.html"><script src="language.js"></script></head>
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="style.css?v=tablet1"><link rel="alternate" hreflang="ja" href="index.html"><link rel="alternate" hreflang="en" href="index-en.html"><script src="language.js"></script></head>
 <body><header><div class="wrap bar"><a class="brand" href="#top"><img src="assets/icon.svg" alt="">Panetoss</a><nav><a href="#windows">Windows</a><a href="#how">How to connect</a><a href="#plan">Plans</a><a href="#faq">FAQ</a></nav><a class="topbtn" href="#release">Availability <b>↓</b></a><div class="languages" role="group" aria-label="Language / 言語"><a lang="ja" href="index.html?lang=ja">日本語</a><a lang="en" href="index-en.html?lang=en" aria-current="true">English</a></div></div></header>
 <main id="top">
 <section class="hero"><div class="wrap intro">
@@ -18,7 +18,7 @@
 <div class="bridge"><svg viewBox="0 0 110 28" aria-hidden="true"><path d="M3 8h103l-6-6M107 20H4l6 6"/></svg>Wi-Fi / USB</div>
 <div><svg viewBox="0 0 64 48" aria-hidden="true"><rect fill="#fff" x="20" y="2" width="24" height="44" rx="5"/><path class="pane" d="M23 8h18v30H23z"/><path d="M30 42h4M38 23H26l5-5m-5 5 5 5"/></svg>Android</div>
 </div>
-<div class="links"><a class="button" href="#how">Get connected <span>↓</span></a><a href="#release">Availability <span>→</span></a></div></div>
+<div class="links"><a class="button" href="#how">Get connected <span>↓</span></a><a href="#release">Availability <span>→</span></a></div><a class="tablet-link" href="#tablet">Using an Android tablet ↓</a></div>
 <div class="visual"><img fetchpriority="high" src="assets/main.png" alt="The Panetoss mascot wearing a blue ribbon and headphones"></div>
 </div></section>
 <section id="windows" class="wrap block">
@@ -30,6 +30,20 @@
 <figure><a class="zoom" href="assets/store-2-window.png" aria-label="Enlarge window sharing screenshot"><img loading="lazy" src="assets/store-2-window.png" width="1784" height="1102" alt="Windows app with a window selected"></a><figcaption><small>PC → Phone</small><h3>Take just the recipe into the kitchen.</h3><p>Keep your other windows on your PC. Allow remote control to scroll through the recipe or zoom in from your phone.</p><a class="route" href="#how" data-way="pc">Share a PC window with your phone ↓</a></figcaption></figure>
 <figure><a class="zoom" href="assets/store-3-phone.png" aria-label="Enlarge phone sharing screenshot"><img loading="lazy" src="assets/store-3-phone.png" width="1784" height="1102" alt="Android screen in a separate window on Windows"></a><figcaption><small>Phone → PC</small><h3>Compare photos on a bigger screen.</h3><p>View photos from your phone on your PC. Allow remote control to browse with your mouse, or just use your PC as a display.</p><a class="route" href="#how" data-way="mobile">Show your phone screen on your PC ↓</a></figcaption></figure>
 </div><p class="hint">Select a screenshot to enlarge it. These images show the Windows app in development.</p>
+<aside id="tablet" class="tablet-note">
+<svg viewBox="0 0 265 148" aria-hidden="true" fill="none" stroke="#244dc3" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<rect x="4" y="12" width="179" height="112" rx="9" fill="white"/><path d="M79 125l-4 12h37l-4-12M61 138h65"/>
+<rect x="15" y="23" width="157" height="89" rx="3" fill="#e4eeff" stroke="none"/>
+<path d="M29 38h32m-32 12h54M29 61h39M29 72h45" stroke="#96b4ed"/>
+<rect x="91" y="31" width="65" height="72" rx="5" fill="white"/>
+<path d="M102 46h34m-34 10h22m-22 34 11-14 12 6 17-17"/>
+<path d="M160 64h28m-7-7 7 7-7 7"/>
+<rect x="195" y="39" width="66" height="98" rx="8" fill="#c9dfff"/>
+<rect x="201" y="47" width="54" height="79" rx="3" fill="white" stroke="none"/>
+<path d="M207 61h33m-33 10h23m-23 37 11-14 12 6 17-17M225 131h6"/>
+</svg>
+<div><small>ANDROID TABLET</small><h3>Keep a reference open beside your PC</h3><p>Imagine writing a report on your PC with just the PDF window mirrored on a tablet beside you. You could check figures without switching windows.</p><p class="tablet-status">Android tablet support has not yet been verified on a physical device.</p></div>
+</aside>
 </section>
 <section id="how" class="wrap block"><div class="guide"><div><small>HOW TO CONNECT</small><h2>Which screen do you want to share?</h2></div><img src="assets/guide-skirt.png" loading="lazy" alt=""></div>
 <div class="tabs"><input type="radio" id="pc" name="way" checked><label for="pc">PC → Phone</label><input type="radio" id="mobile" name="way"><label for="mobile">Phone → PC</label>
@@ -63,7 +77,7 @@
 <details><summary>Will my files close after 30 minutes?</summary><p>Only screen sharing pauses. Panetoss leaves your PC windows and files open.</p></details>
 <details><summary>How do I switch from monthly to a one-time purchase?</summary><p>A one-time purchase does not stop monthly renewal. Cancel Panetoss under Subscriptions in Google Play before your next renewal to avoid another charge.</p></details>
 <details><summary>What if an ad fails to load?</summary><p>Keep Panetoss open on your phone. It automatically reconnects after <span data-wait>3 min</span> from the end of sharing. Closing an ad early does not extend the wait. Ads require internet access.</p></details>
-<details><summary>Does the countdown continue if I close the app?</summary><p>Yes. Keep Panetoss open on your phone for automatic reconnection. If you close the app, reopen it to resume sharing.</p></details><details><summary>Does sharing start automatically after reconnection?</summary><p>When sharing your phone screen, you must grant permission in Android each time, even for a previously approved PC.</p></details><details><summary>How can I share safely?</summary><p>Use a trusted network and check the device and pairing number. Notifications may be visible when sharing your entire phone screen. Allow control from the PC only when needed.</p></details></section>
+<details><summary>Does the countdown continue if I close the app?</summary><p>Yes. Keep Panetoss open on your phone for automatic reconnection. If you close the app, reopen it to resume sharing.</p></details><details><summary>Does sharing start automatically after reconnection?</summary><p>When sharing your phone screen, you must grant permission in Android each time, even for a previously approved PC.</p></details><details><summary>How can I share safely?</summary><p>Use a trusted network and check the device and pairing number. Notifications may be visible when sharing your entire phone screen. Allow control from the PC only when needed.</p></details><details><summary>Can I use a tablet as a second monitor?</summary><p>Panetoss mirrors a window already open on your PC. It does not extend your Windows desktop. We plan to support Android tablets, but have not yet tested them on a physical device.</p></details></section>
 <section id="release"><div class="wrap block rollout"><img loading="lazy" src="assets/welcome.png" alt=""><div><small>WINDOWS × ANDROID</small><h2>Availability in Japan</h2>
 <p>Panetoss is not yet publicly available. Links to both apps will appear here when they launch.</p>
 <div class="stores">
