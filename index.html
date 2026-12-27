@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>パネトス | PCとスマホの画面共有・遠隔操作</title>
+<meta name="description" content="Windowsの窓をAndroidに、Androidの画面をWindowsに。Wi-FiやUSBでつないで、手元から操作できます。">
+<meta name="theme-color" content="#f5f8ff"><meta property="og:title" content="Panetoss ｜ パネトス"><meta property="og:description" content="WindowsとAndroidの画面を双方向に共有。"><meta property="og:image" content="https://ungatos-rgb.github.io/panetoss-site/assets/main.png"><link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="style.css"></head>
+<body><header><div class="wrap bar"><a class="brand" href="#top"><img src="assets/icon.svg" alt="">Panetoss</a><nav><a href="#how">つなぎ方</a><a href="#plan">料金プラン</a><a href="#faq">よくある質問</a><a href="privacy.html">プライバシー</a></nav><a class="topbtn" href="#release">公開情報 <b>↓</b></a></div></header>
+<main id="top">
+<section class="hero"><div class="wrap intro">
+<div class="copy"><small>ストア公開準備中</small><div class="os"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M12 17v4M7 21h10"/></svg>Windows <span>×</span><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>Android</div>
+<h1>PCとスマホを、<br><em>もっと自由に。</em></h1>
+<p>パネトスは、PCとスマホの画面を双方向に共有し、手元の端末から操作できるアプリです。</p>
+<div class="links"><a class="button" href="#how">つなぎ方を見る <span>↓</span></a><a href="#plan">無料版と有料版 <span>→</span></a></div></div>
+<div class="visual"><img fetchpriority="high" src="assets/main.png" alt="青いリボンとヘッドホンをつけ、こちらに手を伸ばすパネトスのキャラクター"></div>
+</div></section>
+<section id="how" class="wrap block"><small>01　/　HOW TO CONNECT</small><h2>どちらの画面を映しますか？</h2>
+<div class="tabs"><input type="radio" id="pc" name="way" checked><label for="pc">PC → スマホ</label><input type="radio" id="mobile" name="way"><label for="mobile">スマホ → PC</label>
+<ol class="forward"><li><h3>同じWi-Fiにつなぐ</h3>PCとスマホを同じWi-Fiにつなぎ、両方でパネトスを開きます。</li><li><h3>映したい窓を選ぶ</h3>PCで「窓を選ぶ」を押し、共有するウィンドウを指定します。</li><li><h3>初回はQRコードを読む</h3>スマホのアプリでPCのQRコードを読み、番号が一致したらPCで「許可する」を押します。</li></ol>
+<ol class="reverse"><li><h3>両方でアプリを開く</h3>同じWi-Fiに接続して、スマホとPCでパネトスを開きます。</li><li><h3>スマホから共有を始める</h3>「このスマホをPCに映す」を選び、案内に沿ってPCに接続します。</li><li><h3>映す範囲を確認する</h3>番号を照合し、PCで「映す」を選びます。スマホの画面を映すたびに、Androidの確認画面で共有範囲を選んで許可してください。</li></ol></div>
+<p class="hint">USBケーブルでも接続できます。スマホのUSBテザリングをオンにしてください。PCの通信に携帯回線のデータを使う場合があります。</p></section>
+<section id="plan"><div class="wrap block"><small>02　/　PLANS</small><h2>無料で30分。続け方は選べます。</h2>
+<p>以下は提供予定のプランです。無料版も全機能を何度でも使えます。</p>
+<div class="plans"><article><h3>無料版</h3><strong>30分<sub> / 1回</sub></strong><p>利用時間が終わると、画面共有が一時停止します。</p>
+<div class="option"><b>そのまま待つ</b><p>スマホでパネトスを開いたまま待つと、<span data-wait>3分</span>後に自動で再接続します。共有を再開すると、また30分使えます。</p></div>
+<div class="option"><b>広告を1本見る</b><p>視聴完了後、待ち時間なしで60分使えます。60分が終わったら、また続け方を選べます。</p></div></article>
+<article class="plus"><h3>有料版</h3><strong>時間無制限</strong><p>時間を気にせず、すべての機能を使えます。</p><ul><li>時間制限による切断なし</li><li>待ち時間なし</li><li>広告の表示なし</li></ul><p>価格と購入方法は、提供開始時にお知らせします。</p></article></div>
+<p class="hint">自動再接続には、接続先のPCと通信できることが必要です。スマホの画面をPCに映す場合は、自動再接続後も広告視聴後も、毎回Androidで画面共有を許可してください。</p>
+<details class="demo"><summary>時間終了後の流れを試す（デモ）</summary>
+<div id="example"><p>広告配信や購入、実際の画面共有はありません。デモでは待ち時間をスキップできます。</p>
+<div class="sim">
+<div id="clock"><span>次の無料利用まで</span><output aria-live="off">--:--</output></div>
+<div aria-live="polite">
+<section data-state="end"><h3>無料の30分が終わりました</h3><p>スマホでパネトスを開いたまま待つと、自動で再接続します。広告を1本見終えると、すぐに60分使えます。</p><button data-go="ad">広告を見て60分使う</button><button data-go="paid">有料版を見る</button><button data-go="home">自動再接続を取り消す</button><button class="skip" data-go="skip">デモで待ち時間をスキップ →</button></section>
+<section data-state="ad" hidden><h3>広告視聴のデモ</h3><p>広告を途中で閉じても、待ち時間は延びません。</p><button data-go="earned">視聴を完了する</button><button data-go="return">途中で閉じる</button></section>
+<section data-state="paid" hidden><h3>有料版は提供準備中です</h3><p>時間制限も広告もなく、全機能を使えます。</p><button data-go="return">戻る</button></section>
+<section data-state="home" hidden><h3>自動再接続を取り消しました</h3><p>待ち時間が終わったら、手動で30分の共有を始められます。</p><button data-go="resume">自動再接続を再び有効にする</button><button data-go="reset">デモを最初に戻す</button></section>
+<section data-state="ready" hidden><h3>30分使えるようになりました</h3><p>自動再接続はオフです。</p><button data-go="free">共有を始める</button></section>
+<section data-state="free" hidden><h3>再接続しました</h3><p>スマホの画面をPCに映す場合は、毎回Androidで許可してください。共有再開から30分使えます。</p><button data-go="next">30分後の画面を見る</button></section>
+<section data-state="earned" hidden><h3>待ち時間なしで再開できます</h3><p>スマホの画面をPCに映す場合は、毎回Androidで許可してください。共有再開から60分使えます。</p><button data-go="next">60分後の画面を見る</button><button data-go="reset">デモを最初に戻す</button></section>
+</div></div></div></details></div></section>
+<section id="faq" class="wrap block"><small>03　/　FAQ</small><h2>よくある質問</h2>
+<details><summary>何をインストールすればいいですか？</summary><p>Windows用とAndroid用のパネトスをそれぞれの端末に入れます。スマホの標準カメラではなく、パネトスのアプリでQRコードを読み取ってください。</p></details>
+<details><summary>30分経つと、作業中のファイルは閉じますか？</summary><p>停止するのは画面共有です。パネトスがPCの窓や作業中のファイルを閉じることはありません。</p></details>
+<details><summary>広告が読み込めない場合は？</summary><p>スマホでパネトスを開いたままにしておくと、共有停止から<span data-wait>3分</span>後に自動で再接続します。広告を途中で閉じても待ち時間は延びません。広告にはインターネット接続が必要です。</p></details>
+<details><summary>アプリを閉じても待ち時間は進みますか？</summary><p>はい。待ち時間は進みますが、自動再接続にはスマホでパネトスを開いたままにする必要があります。アプリを終了した場合は、再度開いてから共有を再開してください。</p></details><details><summary>自動再接続したら、画面共有も自動で始まりますか？</summary><p>スマホの画面をPCに映す場合は、再接続だけでは共有は始まりません。以前に許可したPCでも、共有を始めるたびにAndroidの確認画面で許可が必要です。</p></details><details><summary>画面を共有するときの注意点は？</summary><p>信頼できるネットワークで、接続先と確認番号を確かめてください。スマホの画面全体を映す場合は通知も映ることがあります。PCからの操作は必要なときだけ許可してください。</p></details></section>
+<section id="release"><div class="wrap block"><small>04　/　RELEASE</small><h2>ストア公開に向けて準備中です。</h2><p>Windows版はMicrosoft Store、Android版はGoogle Playで配信予定です。公開後、このページでダウンロード先をお知らせします。</p></div></section>
+</main><footer class="wrap bar"><a class="brand" href="#top"><img src="assets/icon.svg" alt="">Panetoss</a><a href="privacy.html">プライバシーについて</a><a href="#top">ページ上部へ ↑</a></footer>
+<script src="plan-config.js"></script><script src="demo.js"></script></body></html>
