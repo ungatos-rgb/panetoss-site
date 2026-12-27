@@ -3,7 +3,34 @@
 @media(max-width:940px){.wide,nav{display:none}.links{gap:16px;font-size:14px}.button{padding:12px 16px}.intro{min-height:490px}.copy p{max-width:95%}.block{padding-block:56px}article{padding:24px}}
 @media(max-width:720px){.bar{gap:12px;min-height:66px;font-size:13px;flex-wrap:wrap}.brand{font-size:22px;gap:6px}.brand img{width:38px}.topbtn{padding:5px 14px;gap:8px}.intro{display:flex;flex-direction:column}.copy{padding:32px 0 24px;width:100%}.os{font-size:14px}.os svg{width:18px}h1{font-size:clamp(34px,10.6vw,54px);margin:14px 0}.copy p{font-size:15px;max-width:100%}.links{margin-top:20px;flex-wrap:wrap}.visual{height:85vw;max-height:460px}.visual img{width:100%;right:0;object-position:50% 6%;border-radius:38% 38% 0 0}.block{padding-block:44px}ol,.plans{grid-template-columns:1fr}.tabs label{font-size:14px;padding:12px 16px}summary{font-size:16px}.demo{padding:12px 16px}footer .brand{width:100%}.legal h1{font-size:26px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .option{border-top:1px solid #d5dff4;padding-top:16px;margin-top:18px}.option b{font-size:18px;color:#214adc}.plus ul{padding:0;list-style:none;margin:24px 0}.plus li{color:white;border:0;padding:4px 0}.plus li:before{display:inline;content:"✓";font-size:17px;color:#95eeff;margin-right:10px}.demo{margin-top:22px}#example .sim{max-width:480px;margin:24px auto;padding:24px;border-radius:20px;background:#f5f8ff}#example section{margin:0;padding:0;max-width:none}#clock{color:#415273;font-size:14px;margin-bottom:14px}output{display:block;color:#214adc;font:700 44px/1.2 "Segoe UI",sans-serif;font-variant-numeric:tabular-nums}button.skip{font-size:14px;background:none;border:none;color:#415273;padding:6px}#example h3:focus{outline:none}@media(max-width:480px){#example .sim{padding:16px 12px}#example button{padding:10px 8px}}
-body{background:#f8faff;color:#101e44}.wrap{width:min(1100px,90%)}.hero{width:min(1100px,90%);margin:auto;border-radius:36px;background:linear-gradient(120deg,#e6f3ff,#eeeaff)}.intro{width:100%;min-height:0;grid-template-columns:54% 46%}.copy{padding:12% 8%}.copy small{display:inline-block;margin-bottom:20px;background:#fff;padding:5px 14px;border-radius:22px;letter-spacing:.1em}.os{font-size:15px}.hero h1{font-size:clamp(36px,4.2vw,56px);line-height:1.45}.copy p{font-size:17px}.wide{display:none}.visual:before{display:none}.visual img{width:100%;height:100%;top:0;right:0;object-position:50% 12%;border-radius:0;box-shadow:none}.button{border-radius:32px}.block{padding-block:60px}#how li{border-radius:22px;padding:24px;background:#e9efff;border:0}#how li:nth-child(2){background:#e0f6fb}.hint{font-size:15px}.links{flex-wrap:wrap}.legal{max-width:780px}.legal p{line-height:2}.legal a{display:inline-block}.bar{gap:24px}.plus{background:linear-gradient(130deg,#122660,#263fbc)}#release{border-radius:26px;width:min(1100px,90%);margin:auto}#release .block{padding-block:42px}#release h2{font-size:clamp(22px,3vw,32px);margin-bottom:10px}
-@media(max-width:980px){nav{display:none}.copy{padding:8%}.copy p{font-size:16px}.links{margin-top:20px;gap:12px}}
-@media(max-width:760px){.intro{display:flex;flex-direction:column}.hero{border-radius:24px}.copy{padding:26px 7%}.copy small{margin-bottom:10px}.os{font-size:14px}.hero h1{font-size:clamp(27px,8vw,42px);margin:12px 0}.copy p{font-size:15px}.links{font-size:14px;gap:14px}.button{padding:10px 14px;gap:0;min-height:46px}.links span{margin-left:4px}.visual{height:min(96vw,450px)}.visual img{object-position:50% 10%}.block{padding-block:42px}.bar{gap:10px}.topbtn{gap:6px;padding:4px 10px}.tabs label{padding:10px 12px}.brand{font-size:20px}#how li{padding:20px}.plans{grid-template-columns:1fr}.legal h1{font-size:24px}nav{display:flex;order:3;width:100%;gap:8px 16px;flex-wrap:wrap;font-size:13px}.bar{padding:14px 0}.hero .intro{width:100%}}
-@media(min-width:761px){.intro{min-height:min(59vw,655px)}}@media(max-width:760px){.visual{height:min(118vw,560px)}}
+
+.prices{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:12px;margin:20px 0}
+.prices div{border:1px solid #ffffff4d;border-radius:14px;padding:14px;background:#ffffff0d}
+.prices dt{font-weight:700;color:#a7efff}
+.prices dd{margin:0;font-size:13px;color:#edf5ff}
+.prices dd:first-of-type{font-size:28px;line-height:1.45;font-weight:800;color:white}
+
+/* App introduction and release status */
+.copy h1{font-size:clamp(32px,4.48vw,58px);line-height:1.42}
+.copy p b,.jump{color:#1644c2;font-weight:750}
+.jump{display:inline-block;margin-top:16px}
+.win-head,.guide,.rollout{display:flex;align-items:center;justify-content:space-between;gap:28px}
+.win-head img{width:30%;height:240px;object-fit:cover;object-position:50% 12%;border-radius:100px 32px 100px 32px}
+.views,.stores{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin:32px 0 12px}
+.views figure{margin:0;min-width:0}
+.views a{display:block;cursor:zoom-in;background:#eef2ff;padding:4%;border-radius:24px}
+.views img{display:block;width:100%;height:auto;box-shadow:0 7px 18px #162b611a;border-radius:8px}
+.views figcaption{padding:20px 6px 6px}
+.views h3{font-size:clamp(19px,1.8vw,24px);margin:4px 0 6px}
+#how{padding-top:0}
+.guide{min-height:150px;position:relative;padding-right:130px}
+.guide img{position:absolute;right:0;bottom:0;width:146px;height:172px;object-fit:contain;object-position:50% 0}
+.plans strong{font-size:clamp(22px,2.5vw,32px)}
+.rollout{gap:6%;justify-content:flex-start}
+.rollout>img{width:23%;border-radius:140px 140px 32px 32px}
+.rollout>div{flex:1}
+.stores{gap:16px}
+.stores div{padding:16px 18px;border:1px solid #ffffff52;border-radius:16px}
+.stores span{display:block;color:#c3edff;font-size:14px}
+@media(max-width:1050px){nav{gap:18px}.stores{grid-template-columns:1fr}.links{gap:14px;flex-wrap:wrap}}
+@media(max-width:720px){.copy h1{font-size:clamp(25px,8.3vw,46px)}.links{font-size:13px}.links span{margin:0}.links .button{padding:10px 12px;gap:6px}.views{grid-template-columns:1fr}.win-head{display:block;position:relative}.win-head h2{font-size:5.5vw;padding-right:22%;margin-bottom:32px}.win-head img{position:absolute;top:0;right:0;width:22%;height:auto;aspect-ratio:1;object-position:50% 8%;border-radius:50%}.guide{padding-right:82px;min-height:124px}.guide h2{font-size:22px}.guide img{width:95px;height:125px}.rollout{display:block}.rollout>img{width:25%;float:right;margin:0 0 10px 12px;border-radius:48px 48px 12px 12px}.stores{clear:both}.plans article{padding:24px}.rollout h2{font-size:22px}.rollout small{font-size:11px}}
