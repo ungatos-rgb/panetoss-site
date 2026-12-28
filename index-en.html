@@ -13,7 +13,7 @@
 <div class="copy"><div class="eyebrow">ANDROID SCREEN SHARING</div>
 <h1>Easy screen sharing.<br><em>Two-way control with both apps.</em></h1>
 <p>Share from your Android phone or tablet to a browser on the same Wi-Fi. Viewers simply scan a QR code or enter the address. There’s no app to install on their side.</p>
-<div class="links"><a class="button" href="#how" data-way="browser">See how browser sharing works <span aria-hidden="true">↓</span></a></div>
+<p><b>Screen sharing is free</b></p><div class="links"><a class="button" href="#how" data-way="browser">See how browser sharing works <span aria-hidden="true">↓</span></a></div>
 <p class="hint">Browser sharing is in testing in v0.1.4.</p>
 <a class="tester-entry" href="testers-en.html?lang=en">Apply for early access <span aria-hidden="true">→</span></a><small class="terms">Japan · Free to join · Feedback optional</small>
 <p>Add Panetoss on your Windows PC to share in either direction and, with permission, control a compatible device by touch or mouse. <a class="jump" href="#windows">Two-way sharing with Windows →</a></p></div>
@@ -54,33 +54,19 @@
 <input type="radio" id="browser" name="way" checked><label for="browser">Phone → Browser</label><div class="browser-guide"><ol><li><h3>Start sharing on Android</h3>Tap “Show in a browser” in Panetoss, then choose what to share and grant permission in Android.</li><li><h3>Open the link on a viewing device</h3>Join the same Wi-Fi network. Scan the QR code shown on the phone or enter the address in your browser. If you enter it manually, check that the codes match and approve the request on your phone.</li><li><h3>Stop sharing on your phone</h3>Tap the stop sharing button to end the stream for all viewers. Share the QR code and address only with people you trust.</li></ol></div><ol class="forward"><li><h3>Connect to Wi-Fi</h3>Connect both devices to the same Wi-Fi network and open Panetoss on each.</li><li><h3>Choose a window</h3>On your PC, click “Choose a window” and select the window to share.</li><li><h3>Pair the first time</h3>Scan the QR code on your PC with Panetoss on your phone. Check that the numbers match before allowing the connection on your PC.</li></ol>
 <ol class="reverse"><li><h3>Open both apps</h3>Connect to the same Wi-Fi network and open Panetoss on both devices.</li><li><h3>Start on your phone</h3>Choose the option to show your phone screen on your PC and follow the connection prompts.</li><li><h3>Choose what to share</h3>Check that the numbers match and accept the screen on your PC. Each time you share, select what to show and grant permission in Android.</li></ol></div>
 <p class="hint">For USB, turn on USB tethering on your phone. Screen sharing uses no mobile data. To keep other PC traffic off your phone, select “Never use the phone” in Panetoss settings on Windows.</p></section>
-<section id="plan"><div class="wrap block"><small>PLANS</small><h2>Free in both directions, as often as you like.</h2>
-<p>All features are free. For longer sessions, the paid plan removes time limits.</p>
-<div class="plans"><article><h3>Free</h3><strong>All features included</strong><p>Share and control screens as often as you like. Each session lasts 30 minutes. When it pauses, choose how to continue.</p>
-<div class="option"><b>Continue without an ad</b><p>Keep Panetoss open on your phone. It reconnects automatically after <span data-wait>3 min</span>. Share for another 30 minutes when you resume.</p></div>
-<div class="option"><b>Watch one ad for 60 minutes</b><p>Ads are optional. Finish one to skip the three-minute wait. After 60 minutes, you can choose again.</p></div></article>
+<section id="plan"><div class="wrap block"><small>PLANS</small><h2>Screen sharing is free</h2><p>Share from Android to a browser, or use the Windows app for two-way sharing and control. Both modes are free.</p>
+<div class="plans"><article><h3>Free plan</h3><strong>Share and control</strong><p>Use screen sharing and remote control as often as you like.</p></article>
 <article class="plus"><h3>Paid plans on Android</h3><strong>Unlimited time</strong><p>Both options include all features.</p>
 <dl class="prices"><div><dt>One-time</dt><dd>¥980</dd><dd>Pay once</dd></div>
 <div><dt>Monthly</dt><dd>¥150</dd><dd>Renews each month</dd></div></dl><ul><li>No time-based disconnections</li><li>No waiting</li><li>No ads</li></ul><p>Prices for Japan. Purchases on Google Play are not yet publicly available.</p></article></div>
 <p class="hint">Automatic reconnection requires a reachable PC. When sharing your phone screen, grant permission in Android each time, even after reconnecting or watching an ad.</p>
-<details class="demo"><summary>Try the free session demo</summary>
-<div id="example"><p>No real ads, payments or screen sharing. You can skip the wait in this demo.</p>
-<div class="sim">
-<div id="clock"><span>Next free session in</span><output aria-live="off">--:--</output></div>
-<div aria-live="polite">
-<section data-state="end"><h3>Ready for another session?</h3><p>Keep Panetoss open on your phone to reconnect automatically, or finish one ad to get 60 minutes right away.</p><button data-go="ad">Watch one ad to share for 60 min</button><button data-go="paid">View paid plans</button><button data-go="home">Cancel automatic reconnection</button><button class="skip" data-go="skip">Skip the wait in this demo →</button></section>
-<section data-state="ad" hidden><h3>Ad demo</h3><p>Closing an ad early does not extend the wait.</p><button data-go="earned">Finish watching</button><button data-go="return">Close early</button></section>
-<section data-state="paid" hidden><h3>Paid plans are coming soon</h3><p>In Japan, pay ¥980 once or ¥150 per month with automatic monthly renewal. Both include all features without time limits, waits or ads.</p><button data-go="return">Back</button></section>
-<section data-state="home" hidden><h3>Automatic reconnection canceled</h3><p>Once the wait ends, you can start a 30-minute session manually.</p><button data-go="resume">Turn automatic reconnection back on</button><button data-go="reset">Restart demo</button></section>
-<section data-state="ready" hidden><h3>Your next 30 minutes are ready</h3><p>Automatic reconnection is off.</p><button data-go="free">Start sharing</button></section>
-<section data-state="free" hidden><h3>Reconnected</h3><p>To share your phone screen, grant permission in Android each time. Your 30 minutes start when sharing resumes.</p><button data-go="next">Skip ahead 30 minutes</button></section>
-<section data-state="earned" hidden><h3>Resume without waiting</h3><p>To share your phone screen, grant permission in Android each time. Your 60 minutes start when sharing resumes.</p><button data-go="next">Skip ahead 60 minutes</button><button data-go="reset">Restart demo</button></section>
-</div></div></div></details></div></section>
+</div></section>
 <section id="faq" class="wrap block"><small>FAQ</small><h2>Frequently asked questions</h2>
+<details id="free-sessions"><summary>How do I continue a free session?</summary><p>Each free session lasts 30 minutes. Keep Panetoss open on Android to reconnect after 3 minutes. If a rewarded ad is available, you can choose to watch it to resume immediately for 60 minutes.</p></details>
 <details><summary>Can I use just one app?</summary><p>Android v0.1.4 can share a phone screen with browsers on the same Wi-Fi network. Two-way sharing between Windows and Android still requires both apps.</p></details>
 <details><summary>Will my files close after 30 minutes?</summary><p>Only screen sharing pauses. Panetoss leaves your PC windows and files open.</p></details>
 <details><summary>How do I switch from monthly to a one-time purchase?</summary><p>A one-time purchase does not stop monthly renewal. Cancel Panetoss under Subscriptions in Google Play before your next renewal to avoid another charge.</p></details>
-<details><summary>What if an ad fails to load?</summary><p>Keep Panetoss open on your phone. It automatically reconnects after <span data-wait>3 min</span> from the end of sharing. Closing an ad early does not extend the wait. Ads require internet access.</p></details>
+<details><summary>What if an ad fails to load?</summary><p>Keep Panetoss open on your phone. It automatically reconnects after 3 min from the end of sharing. Closing an ad early does not extend the wait. Ads require internet access.</p></details>
 <details><summary>Does the countdown continue if I close the app?</summary><p>Yes. Keep Panetoss open on your phone for automatic reconnection. If you close the app, reopen it to resume sharing.</p></details><details><summary>Does sharing start automatically after reconnection?</summary><p>When sharing your phone screen, you must grant permission in Android each time, even for a previously approved PC.</p></details><details><summary>How can I share safely?</summary><p>Use a trusted network and check the device and pairing number. Notifications may be visible when sharing your entire phone screen. Allow control from the PC only when needed.</p></details><details><summary>Can I use a tablet as a second monitor?</summary><p>Panetoss mirrors a window already open on your PC. It does not extend your Windows desktop. The v0.1.4 development build supports Android 7.0 and later. Viewing a PC window on a tablet can vary by device.</p></details></section>
 <section id="release"><div class="wrap block rollout"><img loading="lazy" src="assets/welcome.png" alt=""><div><small>WINDOWS × ANDROID</small><h2>Availability in Japan</h2>
 <p>The Google Play and Microsoft Store listings are being updated. Download links and availability details will appear here after release.</p>
@@ -97,4 +83,4 @@ document.querySelectorAll('a[data-way]').forEach(link => {
   });
 });
 </script>
-<script src="plan-config.js"></script><script src="demo.js?v=bi1"></script></body></html>
+</body></html>
