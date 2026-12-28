@@ -78,3 +78,14 @@ html:lang(en) h2,html:lang(en) h3{line-height:1.22}
 .browser-guide ol{display:grid}
 .tabs input:focus-visible+label{outline:2px solid #214adc;outline-offset:3px}
 .tabs label{margin-bottom:6px}
+
+.guide-figure{margin:24px 0;min-width:0}
+.guide-figure figcaption{font-size:14px;color:#415273;margin-top:8px}
+.flow-art{position:relative;background:white;border:1px solid #d5dff4;border-radius:18px;overflow:hidden}
+.flow-art>img,.testers-poster img{display:block;width:100%;height:auto}
+.flow-art .flow-icon{position:absolute;display:grid;place-items:center;aspect-ratio:1;background:#1952ca;border-radius:19%}
+.flow-icon img{width:87%;height:87%;object-fit:contain}
+.flow-browser .left{left:9.65%;top:31.15%;width:8.05%}
+.flow-two .left{left:13.08%;top:29.25%;width:5.35%}
+.flow-two .right{left:84.8%;top:31.8%;width:5.35%}
+.testers-poster{display:block;max-width:620px;margin-top:18px;border-radius:14px;overflow:hidden}
