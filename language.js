@@ -1,18 +1,8 @@
 (() => {
   const current = document.documentElement.lang;
   const selected = new URLSearchParams(location.search).get('lang');
-  const key = 'panetoss.language';
-  let language;
-  if (selected === 'ja' || selected === 'en') {
-    language = selected;
-    try { localStorage.setItem(key, selected); } catch {}
-  } else if (current === 'ja') {
-    try { language = localStorage.getItem(key); } catch {}
-    if (!['ja','en'].includes(language)) {
-      const zone = Intl.DateTimeFormat().resolvedOptions().timeZone;
-      language = (zone ? zone === 'Asia/Tokyo' || zone === 'Japan' : navigator.language.startsWith('ja')) ? 'ja' : 'en';
-    }
-  }
+  // The canonical Japanese URL must not redirect returning visitors to English.
+  const language = ['ja','en'].includes(selected) ? selected : current;
   if (language && language !== current) {
     const link = document.querySelector('link[hreflang="' + language + '"]');
     location.replace(link.href + location.search + location.hash);

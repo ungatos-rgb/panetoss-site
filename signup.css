@@ -1,0 +1,12 @@
+.tester-entry,.beta a.tester-entry{
+ display:inline-flex;align-items:center;justify-content:center;gap:.55em;
+ margin:12px 0;padding:15px clamp(12px,2vw,26px);max-width:100%;box-sizing:border-box;
+ color:#102048;background:#ffda59;border:2px solid #152960;border-radius:16px;
+ font-size:clamp(16px,2vw,22px);line-height:1.4;font-weight:800;text-decoration:none;
+ box-shadow:0 4px 0 #142961
+}
+a.tester-entry:hover,.beta a.tester-entry:hover{background:#ffe996;color:#102048}
+a.tester-entry:focus-visible{outline:4px solid #0c85ec;outline-offset:5px}
+.tester-entry span{font-size:1.25em;line-height:1}
+.copy .terms{display:block;color:#172f69;font-size:15px;font-weight:700}
+@media(max-width:540px){a.tester-entry{width:100%}.copy .terms{text-align:center;font-size:14px}}

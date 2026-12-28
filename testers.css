@@ -2,7 +2,7 @@
 .beta-grid{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:4%;padding-block:clamp(32px,5vw,72px)}
 .beta-grid img{width:100%;max-height:460px;object-fit:contain}
 .beta .status{display:inline-flex;align-items:center;gap:10px;color:#2141ae;background:white;border:1px solid #d9e4fd;padding:5px 16px;border-radius:30px;font-weight:700;font-size:14px}
-.beta .status:before{content:"";width:9px;height:9px;border-radius:50%;background:#ed9224}
+.beta .status:before{content:"";width:9px;height:9px;border-radius:50%;background:#13844d}
 .beta h1{font-size:clamp(24px,4.1vw,54px);line-height:1.32;letter-spacing:-.04em;margin:22px 0;text-wrap:balance}
 .beta strong{display:block;color:#214adc;margin:18px 0}
 .beta .button{width:fit-content;display:inline-flex;padding:12px 22px;border-radius:30px;background:#214adc;color:white;font-weight:700}
@@ -14,7 +14,14 @@
 .beta ol{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:18px;counter-reset:stage}
 .beta ol li{background:#f3f7ff;padding:24px;border-radius:18px;counter-increment:stage}
 .beta h3{margin:0;font-size:19px;line-height:1.55}
-.beta h3:before{content:counter(stage);display:inline-block;text-align:center;background:#214adc;color:white;border-radius:50%;width:30px;line-height:30px;margin-right:10px}
+.beta ol h3:before{content:counter(stage);display:inline-block;text-align:center;background:#214adc;color:white;border-radius:50%;width:30px;line-height:30px;margin-right:10px}
 .beta ol p{margin:12px 0 0}.beta-end{background:#e9f6ff;border-radius:22px;padding:32px;margin-bottom:30px}
 .beta .bar{justify-content:space-between;flex-wrap:wrap;gap:12px}
 @media(max-width:760px){.beta-grid,.beta ol{grid-template-columns:1fr;gap:16px}.beta-grid img{max-height:215px}.beta h1{font-size:clamp(24px,8vw,42px)}.beta-part{padding-block:28px}.beta .bar{padding-block:14px}.beta-end{padding:22px}.beta .brand{font-size:21px}.beta .brand img{width:32px}.beta .languages{display:flex}}
+
+.beta li::before{content:none;display:none;counter-increment:none}
+.beta li{border:0}
+.beta ul li{list-style:disc;padding:4px 0}
+.beta .notice{font-size:14px;line-height:1.65;margin:8px 0}
+.beta .safe{margin-top:32px}
+.beta .button{background:transparent;color:#163aa5;padding:8px 0;text-decoration:underline}
