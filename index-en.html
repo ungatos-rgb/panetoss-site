@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#f5f8ff"><meta property="og:title" content="Panetoss">
 <meta property="og:description" content="Panetoss lets you share and control screens between your Windows PC and Android phone in either direction for free.">
 <meta property="og:image" content="https://ungatos-rgb.github.io/panetoss-site/assets/main.png">
-<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="style.css?v=tablet1"><link rel="alternate" hreflang="ja" href="index.html"><link rel="alternate" hreflang="en" href="index-en.html"><link rel="stylesheet" href="signup.css?v=2"><script src="language.js?v=2"></script></head>
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="style.css?v=browser5"><link rel="alternate" hreflang="ja" href="index.html"><link rel="alternate" hreflang="en" href="index-en.html"><link rel="stylesheet" href="signup.css?v=2"><script src="language.js?v=2"></script></head>
 <body><header><div class="wrap bar"><a class="brand" href="#top"><img src="assets/icon.svg" alt="">Panetoss</a><nav><a href="#windows">Windows</a><a href="#how">How to connect</a><a href="#plan">Plans</a><a href="#faq">FAQ</a></nav><a class="topbtn" href="#release">Availability <b>↓</b></a><div class="languages" role="group" aria-label="Language / 言語"><a lang="ja" href="index.html?lang=ja">日本語</a><a lang="en" href="index-en.html?lang=en" aria-current="true">English</a></div></div></header>
 <main id="top">
 <section class="hero"><div class="wrap intro">
@@ -19,7 +19,7 @@
 <div class="bridge"><svg viewBox="0 0 110 28" aria-hidden="true"><path d="M3 8h103l-6-6M107 20H4l6 6"/></svg>Wi-Fi / USB</div>
 <div><svg viewBox="0 0 64 48" aria-hidden="true"><rect fill="#fff" x="20" y="2" width="24" height="44" rx="5"/><path class="pane" d="M23 8h18v30H23z"/><path d="M30 42h4M38 23H26l5-5m-5 5 5 5"/></svg>Android</div>
 </div>
-<div class="links"><a class="button" href="#how">Get connected <span>↓</span></a><a href="#release">Availability <span>→</span></a></div><a class="tablet-link" href="#tablet">Using an Android tablet ↓</a></div>
+<a class="tablet-link" href="#how" data-way="browser">See browser sharing in v0.1.4 ↓</a><div class="links"><a class="button" href="#how">Get connected <span>↓</span></a><a href="#release">Availability <span>→</span></a></div><a class="tablet-link" href="#tablet">Using an Android tablet ↓</a></div>
 <div class="visual"><img fetchpriority="high" src="assets/main.png" alt="The Panetoss mascot wearing a blue ribbon and headphones"></div>
 </div></section>
 <section id="windows" class="wrap block">
@@ -48,7 +48,7 @@
 </section>
 <section id="how" class="wrap block"><div class="guide"><div><small>HOW TO CONNECT</small><h2>Which screen do you want to share?</h2></div><img src="assets/guide-skirt.png" loading="lazy" alt=""></div>
 <div class="tabs"><input type="radio" id="pc" name="way" checked><label for="pc">PC → Phone</label><input type="radio" id="mobile" name="way"><label for="mobile">Phone → PC</label>
-<ol class="forward"><li><h3>Connect to Wi-Fi</h3>Connect both devices to the same Wi-Fi network and open Panetoss on each.</li><li><h3>Choose a window</h3>On your PC, click “Choose a window” and select the window to share.</li><li><h3>Pair the first time</h3>Scan the QR code on your PC with Panetoss on your phone. Check that the numbers match before allowing the connection on your PC.</li></ol>
+<input type="radio" id="browser" name="way"><label for="browser">Phone → Browser</label><div class="browser-guide"><p class="hint">In testing for Android v0.1.4</p><h3>View your Android screen in a browser on the same Wi-Fi network.</h3><p>Viewers can watch without installing an app. Up to three devices can watch at once on both free and paid plans. Browser viewing shares video only, with no audio or remote control.</p><ol><li><h3>Start sharing on Android</h3>Tap “Show in a browser” in Panetoss, then choose what to share and grant permission in Android.</li><li><h3>Open the link on a viewing device</h3>Join the same Wi-Fi network. Scan the QR code shown on the phone or enter the address in your browser. If you enter it manually, check that the codes match and approve the request on your phone.</li><li><h3>Stop sharing on your phone</h3>Tap the stop sharing button to end the stream for all viewers. Share the QR code and address only with people you trust.</li></ol></div><ol class="forward"><li><h3>Connect to Wi-Fi</h3>Connect both devices to the same Wi-Fi network and open Panetoss on each.</li><li><h3>Choose a window</h3>On your PC, click “Choose a window” and select the window to share.</li><li><h3>Pair the first time</h3>Scan the QR code on your PC with Panetoss on your phone. Check that the numbers match before allowing the connection on your PC.</li></ol>
 <ol class="reverse"><li><h3>Open both apps</h3>Connect to the same Wi-Fi network and open Panetoss on both devices.</li><li><h3>Start on your phone</h3>Choose the option to show your phone screen on your PC and follow the connection prompts.</li><li><h3>Choose what to share</h3>Check that the numbers match and accept the screen on your PC. Each time you share, select what to show and grant permission in Android.</li></ol></div>
 <p class="hint">For USB, turn on USB tethering on your phone. Screen sharing uses no mobile data. To keep other PC traffic off your phone, select “Never use the phone” in Panetoss settings on Windows.</p></section>
 <section id="plan"><div class="wrap block"><small>PLANS</small><h2>Free in both directions, as often as you like.</h2>
@@ -74,7 +74,7 @@
 <section data-state="earned" hidden><h3>Resume without waiting</h3><p>To share your phone screen, grant permission in Android each time. Your 60 minutes start when sharing resumes.</p><button data-go="next">Skip ahead 60 minutes</button><button data-go="reset">Restart demo</button></section>
 </div></div></div></details></div></section>
 <section id="faq" class="wrap block"><small>FAQ</small><h2>Frequently asked questions</h2>
-<details><summary>Can I use just one app?</summary><p>You need both the Windows and Android apps. A phone browser alone cannot connect. Scan the QR code with Panetoss on your phone instead of the standard camera app.</p></details>
+<details><summary>Can I use just one app?</summary><p>Android v0.1.4 can share a phone screen with browsers on the same Wi-Fi network. Two-way sharing between Windows and Android still requires both apps.</p></details>
 <details><summary>Will my files close after 30 minutes?</summary><p>Only screen sharing pauses. Panetoss leaves your PC windows and files open.</p></details>
 <details><summary>How do I switch from monthly to a one-time purchase?</summary><p>A one-time purchase does not stop monthly renewal. Cancel Panetoss under Subscriptions in Google Play before your next renewal to avoid another charge.</p></details>
 <details><summary>What if an ad fails to load?</summary><p>Keep Panetoss open on your phone. It automatically reconnects after <span data-wait>3 min</span> from the end of sharing. Closing an ad early does not extend the wait. Ads require internet access.</p></details>

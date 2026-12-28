@@ -72,3 +72,9 @@ html:lang(en) h2,html:lang(en) h3{line-height:1.22}
 .tablet-note h3{margin:4px 0 10px;font-size:clamp(21px,2vw,28px);line-height:1.4}
 .tablet-status{margin-top:10px;font-size:14px;font-weight:650;color:#264580}
 @media(max-width:720px){.tablet-note{grid-template-columns:1fr;gap:16px}.tablet-note svg{width:60%}.tablet-link{font-size:13px}.tablet-note p{font-size:15px}.tablet-note .tablet-status{font-size:14px}}
+
+.browser-guide{display:none;margin-top:24px}
+#browser:checked~.browser-guide{display:block}
+.browser-guide ol{display:grid}
+.tabs input:focus-visible+label{outline:2px solid #214adc;outline-offset:3px}
+.tabs label{margin-bottom:6px}
