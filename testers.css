@@ -30,3 +30,7 @@
 .beta ol .tester-entry{margin-top:auto;font-size:17px;padding:12px 20px;color:#102048}
 .beta ol p{margin-bottom:16px}
 .beta ol .next{margin-top:0;padding:12px 16px;background:#fff6d1;border:2px solid #ffda59;border-radius:12px;color:#102048}
+.routes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:18px 0 8px}
+.routes a{display:flex;flex-direction:column;gap:6px;padding:18px;border:2px solid #c9d9fb;border-radius:16px;background:white;color:#0e2050}
+.routes b{font-size:19px;color:#214adc}.routes span{font-weight:500;color:#415273;line-height:1.6}.routes em{margin-top:auto;padding-top:6px;font-size:14px;color:#1644c2}
+@media(max-width:760px){.routes{grid-template-columns:minmax(0,1fr)}}
