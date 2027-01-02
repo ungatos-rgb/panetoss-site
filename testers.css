@@ -25,3 +25,7 @@
 .beta .notice{font-size:14px;line-height:1.65;margin:8px 0}
 .beta .safe{margin-top:32px}
 .beta .button{background:transparent;color:#163aa5;padding:8px 0;text-decoration:underline}
+
+.beta ol li{display:flex;flex-direction:column;align-items:flex-start}
+.beta ol .tester-entry{margin-top:auto;font-size:17px;padding:12px 20px;color:#102048}
+.beta ol p{margin-bottom:16px}

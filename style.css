@@ -119,3 +119,4 @@ body{background:white;color-scheme:light}
 @media(max-width:720px){.ways li,.ways li:nth-child(n){grid-column:1/-1}.ways li{padding:20px}.pairing{grid-template-columns:minmax(0,1fr)}.pairing img{max-width:260px;margin:auto}.copy .lead{font-size:clamp(17px,5vw,24px)}.copy h1{font-size:clamp(38px,12vw,64px)}.tabs label+input+label{margin-left:0}}
 .tabs label{margin-right:8px}.tabs label+input+label{margin-left:0}@media(max-width:540px){.copy .terms{letter-spacing:0;font-size:13px}}
 html:lang(en) .copy h1{font-size:clamp(38px,5.4vw,72px)}
+.stores .store-go{margin-top:12px;color:#ffda59;font-weight:800;text-decoration:underline;text-underline-offset:4px}
